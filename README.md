@@ -14,11 +14,11 @@
 ### 📔 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [李商隐 Li Shangyin：春雨 Spring Rain](https://www.ocf.berkeley.edu/~czchen/li-shangyin-chun-yu/)
-- [张衡 Zhang Heng：东京赋 Prose-Poem on the Eastern Capital](https://www.ocf.berkeley.edu/~czchen/zhang-heng-dong-jing-fu/)
-- [吴恭亨《对联话》选，以及创作一些](https://www.ocf.berkeley.edu/~czchen/wu-gongheng-couplets-select/)
-- [读陈维崧《王西樵十笏草堂辛甲集序》笔记](https://www.ocf.berkeley.edu/~czchen/chen-weisong-wangxijiao/)
-- [佚名 Anonymous：祭驴文 Elegy of an Ass](https://www.ocf.berkeley.edu/~czchen/elegy-of-an-ass/)
+- [Still and Steady: Labour, Leisure, and Lyric Universality](https://www.ocf.berkeley.edu/~czchen/still-and-steady/)
+- [The Economy of Thought: AI, Writing, &amp;amp; the End&lpar;s&rpar; of Education](https://www.ocf.berkeley.edu/~czchen/the-economy-of-thought/)
+- [Freedom in ‘The Fiancée’](https://www.ocf.berkeley.edu/~czchen/freedom-in-the-fiancee/)
+- [The Priest and the Legislator: Religious Authority in Shelley and Keats](https://www.ocf.berkeley.edu/~czchen/the-priest-and-the-legislator/)
+- [Playing Through the Loss](https://www.ocf.berkeley.edu/~czchen/playing-through-the-loss/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More blog posts...](https://www.ocf.berkeley.edu/~czchen/)
